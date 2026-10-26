@@ -194,10 +194,12 @@ const PROJETOS = [
         texto: {
           pt: [
             "A retradução do grupo SMS Power parte da versão japonesa original e traz várias melhorias de qualidade de vida: menu de opções no jogo (velocidade de caminhada, metade das batalhas, fonte), suporte a controle de Mega Drive e um roteiro revisado. Este patch adapta o minimapa V3 para essa versão, com os ganchos reescritos para o código dela.",
+            "Novo na versão 2.0: áreas diferentes que usam o mesmo layout não misturam mais os rastros, e a exploração é gravada junto com cada um dos sete saves (use Save antes de desligar; caminhar não faz autosave).",
             "A tradução é do SMS Power, não minha: baixe-a no site oficial deles. Este IPS contém só o minimapa e é aplicado por cima da tradução inglesa normal (não a literal)."
           ],
           en: [
             "The SMS Power retranslation is based on the original Japanese release and adds many quality-of-life improvements: an in-game options menu (walk speed, half battles, font), Mega Drive controller support and a revised script. This patch adapts the V3 minimap to that version, with its hooks rewritten for that code.",
+            "New in version 2.0: different areas that share a layout no longer mix their trails, and exploration is stored with each of the seven save slots (use Save before switching off; walking does not autosave).",
             "The translation is by SMS Power, not me: get it from their official page. This IPS contains only the minimap and goes on top of the normal English translation (not the literal one)."
           ]
         },
@@ -206,17 +208,17 @@ const PROJETOS = [
             "Pegue a ROM Phantasy Star (Japan) — CRC32 6605D36A",
             "Aplique a tradução do SMS Power 2.6.1, arquivo ps1jert.en.ips (inglês normal) — resultado CRC32 2CD659D4",
             "Aplique o IPS do minimapa abaixo",
-            "Em flashcart: precisa de mapper Sega e pelo menos 16 KiB de SRAM; sem isso o mapa se desliga sozinho para proteger os saves"
+            "Em flashcart: precisa de mapper Sega e pelo menos 32 KiB de SRAM; sem isso o mapa se desliga sozinho para proteger os saves"
           ],
           en: [
             "Get the Phantasy Star (Japan) ROM — CRC32 6605D36A",
             "Apply the SMS Power 2.6.1 translation, file ps1jert.en.ips (normal English) — result CRC32 2CD659D4",
             "Apply the minimap IPS below",
-            "On a flashcart: needs a Sega mapper and at least 16 KiB of SRAM; without it the map switches itself off to protect your saves"
+            "On a flashcart: needs a Sega mapper and at least 32 KiB of SRAM; without it the map switches itself off to protect your saves"
           ]
         },
         links: [
-          { texto: { pt: "Baixar IPS (SMS Power EN 2.6.1)", en: "Download IPS (SMS Power EN 2.6.1)" }, url: "downloads/phantasy-star-smspower-en-2.6.1-map-hack-1.0.ips" },
+          { texto: { pt: "Baixar IPS (SMS Power EN 2.6.1)", en: "Download IPS (SMS Power EN 2.6.1)" }, url: "downloads/phantasy-star-smspower-en-2.6.1-map-hack-2.0.ips" },
           { texto: { pt: "Tradução no SMS Power", en: "Translation at SMS Power" }, url: "https://www.smspower.org/Translations/PhantasyStar-SMS-EN" }
         ],
         galeria: [
