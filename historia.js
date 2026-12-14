@@ -53,12 +53,12 @@ const HISTORIA = {
         pt: "Depois de anos dedicados aos estudos, à carreira e a enfrentar vários problemas na vida, decidiu voltar. Agora, com a ajuda da inteligência artificial, traz novidades para a cena do romhacking.",
         en: "After years devoted to his studies, his career and getting through many hardships in life, he decided to come back. Now, with the help of artificial intelligence, he is bringing new things to the romhacking scene."
       },
-      img: "img/dq3/aliahan.png",
+      img: "img/hydra-castle/chefe.jpg",
       legenda: {
-        pt: "Dragon Quest III rodando no Mega Drive, um dos projetos atuais.",
-        en: "Dragon Quest III running on the Mega Drive, one of the current projects."
+        pt: "Hydra Castle Labyrinth rodando no Mega Drive, um dos projetos atuais.",
+        en: "Hydra Castle Labyrinth running on the Mega Drive, one of the current projects."
       },
-      projeto: "dragon-quest-3"
+      projeto: "hydra-castle"
     }
   ]
 };

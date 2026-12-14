@@ -26,48 +26,6 @@
 
 const PROJETOS = [
   {
-    id: "dragon-quest-3",
-    titulo: "Dragon Quest III",
-    tipo: "port",
-    de: "Super Nintendo",
-    para: "Mega Drive",
-    status: "em-andamento",
-    capa: "img/dq3/aliahan.png",
-    resumo: {
-      pt: "Port do remake de SNES para o Mega Drive, com cenários, batalhas e músicas refeitos para o hardware da Sega.",
-      en: "Port of the SNES remake to the Mega Drive, with maps, battles and music rebuilt for Sega's hardware."
-    },
-    texto: {
-      pt: [
-        "Dragon Quest III é um dos RPGs mais importantes da história, e o remake de Super Nintendo nunca saiu para o Mega Drive. Este projeto leva o jogo inteiro para o console da Sega, feito para o hardware original.",
-        "O código do jogo foi traduzido do processador do SNES (65816) para o do Mega Drive (68000). Os gráficos foram convertidos para a paleta e os limites de cor do Mega Drive, e as músicas foram refeitas para o chip de som FM (YM2612).",
-        "Cada cidade, castelo e dungeon é conferido lado a lado com o original: portas, baús, diálogos, eventos e os ciclos de dia e noite."
-      ],
-      en: [
-        "Dragon Quest III is one of the most important RPGs ever made, and its Super Nintendo remake never came to the Mega Drive. This project brings the whole game to Sega's console, made for the original hardware.",
-        "The game code was translated from the SNES processor (65816) to the Mega Drive's (68000). Graphics were converted to the Mega Drive palette and colour limits, and the music was rearranged for the FM sound chip (YM2612).",
-        "Every town, castle and dungeon is checked side by side with the original: doors, chests, dialogue, events and the day/night cycle."
-      ]
-    },
-    destaques: {
-      pt: ["Feito para o hardware do Mega Drive", "Gráficos convertidos para a paleta do Mega Drive", "Músicas refeitas em FM", "Ciclo de dia e noite, lojas, igrejas, batalhas e magias"],
-      en: ["Made for the Mega Drive hardware", "Graphics converted to the Mega Drive palette", "Music rearranged for FM", "Day/night cycle, shops, churches, battles and spells"]
-    },
-    galeria: [
-      { img: "img/dq3/titulo.png", legenda: { pt: "Tela de título", en: "Title screen" } },
-      { img: "img/dq3/aliahan.png", legenda: { pt: "Aliahan, a cidade inicial", en: "Aliahan, the starting town" } },
-      { img: "img/dq3/dialogo.png", legenda: { pt: "Diálogo com os moradores", en: "Talking to the townspeople" } },
-      { img: "img/dq3/interior.png", legenda: { pt: "Interior de uma casa", en: "Inside a house" } },
-      { img: "img/dq3/campo.png", legenda: { pt: "Mapa do mundo", en: "World map" } },
-      { img: "img/dq3/torre.png", legenda: { pt: "Torre de Shampane", en: "Shampane Tower" } },
-      { img: "img/dq3/batalha.png", legenda: { pt: "Batalha na floresta", en: "Forest battle" } },
-      { img: "img/dq3/comparacao.png", legenda: { pt: "Super Nintendo e Mega Drive lado a lado", en: "Super Nintendo and Mega Drive side by side" } }
-    ],
-    links: [
-      { texto: { pt: "Acompanhe no YouTube", en: "Follow on YouTube" }, url: "https://www.youtube.com/@junkatana" }
-    ]
-  },
-  {
     id: "dogs-of-war",
     titulo: "Dogs of War",
     tipo: "port",
@@ -370,7 +328,7 @@ const PROJETOS = [
       en: ["The original menus, windows, fonts and colours", "Same hotkeys (F5/F7 to save and load state)", "Video filters: Scale2x, 2xSaI, Scanlines, TV, CRT", "Fullscreen, USB controllers and an auto-hiding GUI"]
     },
     galeria: [
-      { img: "img/genecyst/title.png", legenda: { pt: "Rodando Dragon Quest III para Mega Drive", en: "Running Dragon Quest III for Mega Drive" } },
+      { img: "img/genecyst/title.png", legenda: { pt: "Rodando um jogo de Mega Drive", en: "Running a Mega Drive game" } },
       { img: "img/genecyst/menus.png", legenda: { pt: "Os menus com o sangue escorrendo", en: "The menus with dripping blood" } },
       { img: "img/genecyst/load-rom.png", legenda: { pt: "Carregar ROM", en: "Load ROM" } },
       { img: "img/genecyst/viewers.png", legenda: { pt: "Visualizadores de paleta e padrões", en: "Palette and pattern viewers" } },
