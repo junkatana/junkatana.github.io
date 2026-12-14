@@ -153,6 +153,25 @@ function desenhar() {
     s.appendChild(galeria(projeto.galeria));
     area.appendChild(s);
   }
+
+  // Créditos aos autores originais
+  if (projeto.creditos && projeto.creditos.length) {
+    const s = secao(t("creditos"));
+    const ul = el("ul", "creditos");
+    for (const c of projeto.creditos) {
+      const li = el("li", null, c.url ? null : tr(c.texto));
+      if (c.url) {
+        const a = el("a", null, tr(c.texto));
+        a.href = c.url;
+        a.target = "_blank";
+        a.rel = "noopener";
+        li.appendChild(a);
+      }
+      ul.appendChild(li);
+    }
+    s.appendChild(ul);
+    area.appendChild(s);
+  }
 }
 
 const ampliada = document.getElementById("ampliada");

@@ -16,6 +16,7 @@
 //    video      arquivo .mp4 (opcional)
 //    galeria    lista de { img, legenda }
 //    links      lista de { texto, url }
+//    creditos   lista de { texto, url } com os autores originais (url opcional)
 //    versao     versão do patch para download (opcional)
 //    requer     ROM original necessária para aplicar o patch (opcional)
 //    variantes  versões extras do patch, cada uma com titulo, texto, passos, links e galeria (opcional)
@@ -145,10 +146,17 @@ const PROJETOS = [
       { img: "img/hydra-castle/agua.jpg", legenda: { pt: "Masmorra alagada", en: "Flooded dungeon" } },
       { img: "img/hydra-castle/lava.jpg", legenda: { pt: "Masmorra de lava", en: "Lava dungeon" } }
     ],
+    creditos: [
+      { texto: { pt: "Jogo original: E. Hashimoto (Buster), 2011", en: "Original game: E. Hashimoto (Buster), 2011" } },
+      { texto: { pt: "Versão em C/SDL usada como base: ptitSeb", en: "C/SDL version used as the base: ptitSeb" }, url: "https://github.com/ptitSeb/hydracastlelabyrinth" },
+      { texto: { pt: "Port para 3DS, base da versão SDL: autor anônimo", en: "3DS port, base of the SDL version: anonymous author" } },
+      { texto: { pt: "Música: Matajuurou", en: "Music: Matajuurou" } },
+      { texto: { pt: "Port para Mega Drive: Junkatana (código no GitHub)", en: "Mega Drive port: Junkatana (code on GitHub)" }, url: "https://github.com/junkatana/Hydra-castle-md" }
+    ],
     links: [
       { texto: { pt: "Baixar ROM grátis (.bin)", en: "Download free ROM (.bin)" }, url: "downloads/hydra-castle-md.bin" },
       { texto: { pt: "Código-fonte e créditos no GitHub", en: "Source code and credits on GitHub" }, url: "https://github.com/junkatana/Hydra-castle-md" },
-      { texto: { pt: "Versão em SDL do ptitSeb", en: "ptitSeb's SDL version" }, url: "https://github.com/ptitSeb/hydracastlelabyrinth" },
+      { texto: { pt: "Projeto original no GitHub (ptitSeb)", en: "Original project on GitHub (ptitSeb)" }, url: "https://github.com/ptitSeb/hydracastlelabyrinth" },
       { texto: { pt: "Acompanhe no YouTube", en: "Follow on YouTube" }, url: "https://www.youtube.com/@junkatana" }
     ]
   },

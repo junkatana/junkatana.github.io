@@ -655,3 +655,6 @@ body, h1, h2, h3, button, a { font-variant-ligatures: none; }
   .licao { padding: 18px 16px 20px; }
   .anatomia { font-size: 1.2rem; }
 }
+
+.creditos { margin: 0; padding-left: 20px; line-height: 1.9; }
+.creditos a { color: var(--ouro); }
