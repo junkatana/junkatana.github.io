@@ -107,6 +107,46 @@ const PROJETOS = [
     ]
   },
   {
+    id: "hydra-castle",
+    titulo: "Hydra Castle Labyrinth",
+    tipo: "port",
+    de: "PC",
+    para: "Mega Drive",
+    status: "em-andamento",
+    capa: "img/hydra-castle/chefe.jpg",
+    resumo: {
+      pt: "Port do metroidvania gratuito de E. Hashimoto (2011) para o Mega Drive, com o castelo, as oito masmorras e os chefes.",
+      en: "Port of E. Hashimoto's free 2011 metroidvania to the Mega Drive, with the castle, all eight dungeons and the bosses."
+    },
+    texto: {
+      pt: [
+        "Hydra Castle Labyrinth é um metroidvania gratuito criado por E. Hashimoto (Buster) em 2011. Você explora um castelo cheio de segredos, encontra armas e itens que abrem novos caminhos e enfrenta os chefes das masmorras até chegar à Hydra.",
+        "O port parte da versão em C/SDL do ptitSeb. A lógica do jogo foi adaptada para o processador do Mega Drive, os gráficos foram reduzidos para as paletas do console e as músicas, de Matajuurou, foram refeitas para os chips de som da Sega."
+      ],
+      en: [
+        "Hydra Castle Labyrinth is a free metroidvania created by E. Hashimoto (Buster) in 2011. You explore a castle full of secrets, find weapons and items that open new paths and fight the dungeon bosses on the way to the Hydra.",
+        "The port is based on ptitSeb's C/SDL version. The game logic was adapted to the Mega Drive processor, the graphics were reduced to the console's palettes and the music, by Matajuurou, was rearranged for Sega's sound chips."
+      ]
+    },
+    destaques: {
+      pt: ["Jogo completo, do começo aos créditos", "Castelo e oito masmorras", "Músicas refeitas para o som do Mega Drive", "Salvamento automático a cada sala"],
+      en: ["Full game, from start to credits", "Castle and eight dungeons", "Music rearranged for the Mega Drive sound chips", "Autosave in every room"]
+    },
+    video: "img/hydra-castle/gameplay.mp4",
+    galeria: [
+      { img: "img/hydra-castle/titulo.jpg", legenda: { pt: "Tela de título", en: "Title screen" } },
+      { img: "img/hydra-castle/castelo.jpg", legenda: { pt: "Explorando o castelo", en: "Exploring the castle" } },
+      { img: "img/hydra-castle/chefe.jpg", legenda: { pt: "Luta contra um chefe", en: "Boss fight" } },
+      { img: "img/hydra-castle/masmorra.jpg", legenda: { pt: "Dentro de uma masmorra", en: "Inside a dungeon" } },
+      { img: "img/hydra-castle/agua.jpg", legenda: { pt: "Masmorra alagada", en: "Flooded dungeon" } },
+      { img: "img/hydra-castle/lava.jpg", legenda: { pt: "Masmorra de lava", en: "Lava dungeon" } }
+    ],
+    links: [
+      { texto: { pt: "Versão em SDL do ptitSeb", en: "ptitSeb's SDL version" }, url: "https://github.com/ptitSeb/hydracastlelabyrinth" },
+      { texto: { pt: "Acompanhe no YouTube", en: "Follow on YouTube" }, url: "https://www.youtube.com/@junkatana" }
+    ]
+  },
+  {
     id: "shining-in-the-darkness",
     titulo: "Shining in the Darkness — Map Hack",
     tipo: "romhack",
