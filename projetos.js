@@ -112,19 +112,23 @@ const PROJETOS = [
     tipo: "port",
     de: "PC",
     para: "Mega Drive",
-    status: "em-andamento",
+    status: "concluido",
     capa: "img/hydra-castle/chefe.jpg",
     resumo: {
-      pt: "Port do metroidvania gratuito de E. Hashimoto (2011) para o Mega Drive, com o castelo, as oito masmorras e os chefes.",
-      en: "Port of E. Hashimoto's free 2011 metroidvania to the Mega Drive, with the castle, all eight dungeons and the bosses."
+      pt: "ROM completa para download gratuito. O metroidvania de E. Hashimoto (2011) no Mega Drive, com o castelo, oito masmorras e chefes.",
+      en: "Full ROM available as a free download. E. Hashimoto's 2011 metroidvania on Mega Drive, with the castle, eight dungeons and bosses."
     },
     texto: {
       pt: [
         "Hydra Castle Labyrinth é um metroidvania gratuito criado por E. Hashimoto (Buster) em 2011. Você explora um castelo cheio de segredos, encontra armas e itens que abrem novos caminhos e enfrenta os chefes das masmorras até chegar à Hydra.",
+        "A ROM completa está disponível gratuitamente no botão acima: não precisa aplicar patch nem fornecer outra ROM. Abra o arquivo .bin em um emulador de Mega Drive ou use um cartucho flash compatível com SRAM. O código-fonte, as instruções de compilação e os créditos estão no GitHub.",
+        "Controles: B usa a espada, C pula, A usa a arma secundária, X/Y/Z ou baixo + A troca a arma, cima interage e Start abre o inventário.",
         "O port parte da versão em C/SDL do ptitSeb. A lógica do jogo foi adaptada para o processador do Mega Drive, os gráficos foram reduzidos para as paletas do console e as músicas, de Matajuurou, foram refeitas para os chips de som da Sega."
       ],
       en: [
         "Hydra Castle Labyrinth is a free metroidvania created by E. Hashimoto (Buster) in 2011. You explore a castle full of secrets, find weapons and items that open new paths and fight the dungeon bosses on the way to the Hydra.",
+        "The complete ROM is available as a free download above: no patch or original ROM is required. Open the .bin file in a Mega Drive emulator or use an SRAM-compatible flash cartridge. Source code, build instructions and credits are available on GitHub.",
+        "Controls: B swings the sword, C jumps, A uses the secondary weapon, X/Y/Z or down + A changes weapons, up interacts, and Start opens the inventory.",
         "The port is based on ptitSeb's C/SDL version. The game logic was adapted to the Mega Drive processor, the graphics were reduced to the console's palettes and the music, by Matajuurou, was rearranged for Sega's sound chips."
       ]
     },
@@ -142,6 +146,8 @@ const PROJETOS = [
       { img: "img/hydra-castle/lava.jpg", legenda: { pt: "Masmorra de lava", en: "Lava dungeon" } }
     ],
     links: [
+      { texto: { pt: "Baixar ROM grátis (.bin)", en: "Download free ROM (.bin)" }, url: "downloads/hydra-castle-md.bin" },
+      { texto: { pt: "Código-fonte e créditos no GitHub", en: "Source code and credits on GitHub" }, url: "https://github.com/junkatana/Hydra-castle-md" },
       { texto: { pt: "Versão em SDL do ptitSeb", en: "ptitSeb's SDL version" }, url: "https://github.com/ptitSeb/hydracastlelabyrinth" },
       { texto: { pt: "Acompanhe no YouTube", en: "Follow on YouTube" }, url: "https://www.youtube.com/@junkatana" }
     ]
