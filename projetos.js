@@ -150,6 +150,7 @@ const PROJETOS = [
     },
     video: "img/tuxemon/gameplay.mp4",
     galeria: [
+      { img: "img/tuxemon/console.gif", legenda: { pt: "Rodando num Mega Drive de verdade", en: "Running on a real Mega Drive" } },
       { img: "img/tuxemon/titulo.gif", legenda: { pt: "A abertura animada do original", en: "The original animated title screen" } },
       { img: "img/tuxemon/cidade.jpg", legenda: { pt: "A cidade do começo", en: "The starting town" } },
       { img: "img/tuxemon/rival.jpg", legenda: { pt: "A primeira batalha", en: "The first battle" } },
