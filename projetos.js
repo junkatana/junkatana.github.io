@@ -150,7 +150,7 @@ const PROJETOS = [
     },
     video: "img/tuxemon/gameplay.mp4",
     galeria: [
-      { img: "img/tuxemon/titulo.jpg", legenda: { pt: "Tela de título", en: "Title screen" } },
+      { img: "img/tuxemon/titulo.gif", legenda: { pt: "A abertura animada do original", en: "The original animated title screen" } },
       { img: "img/tuxemon/cidade.jpg", legenda: { pt: "A cidade do começo", en: "The starting town" } },
       { img: "img/tuxemon/rival.jpg", legenda: { pt: "A primeira batalha", en: "The first battle" } },
       { img: "img/tuxemon/batalha.jpg", legenda: { pt: "Escolhendo a técnica", en: "Choosing a technique" } },
@@ -166,6 +166,8 @@ const PROJETOS = [
       { texto: { pt: "Port para Mega Drive: Junkatana", en: "Mega Drive port: Junkatana" } }
     ],
     links: [
+      { texto: { pt: "Baixar a ROM (itch.io)", en: "Download the ROM (itch.io)" }, url: "https://junkatana.itch.io/tuxemon-md" },
+      { texto: { pt: "Código-fonte (GitHub)", en: "Source code (GitHub)" }, url: "https://github.com/junkatana/tuxemon-md-port" },
       { texto: { pt: "Projeto original (Tuxemon)", en: "Original project (Tuxemon)" }, url: "https://tuxemon.org" },
       { texto: { pt: "Acompanhe no YouTube", en: "Follow on YouTube" }, url: "https://www.youtube.com/@junkatana" }
     ]
