@@ -119,6 +119,58 @@ const PROJETOS = [
     ]
   },
   {
+    id: "tuxemon",
+    titulo: "Tuxemon",
+    tipo: "port",
+    de: "PC",
+    para: "Mega Drive",
+    status: "concluido",
+    capa: "img/tuxemon/rival.jpg",
+    resumo: {
+      pt: "O RPG livre de capturar monstros no Mega Drive, com a campanha Spyder inteira, em português e inglês.",
+      en: "The free monster-catching RPG on Mega Drive, with the whole Spyder campaign, in English and Portuguese."
+    },
+    texto: {
+      pt: [
+        "Tuxemon é um RPG livre de capturar e treinar monstros, feito em Python por uma comunidade de código aberto. Este port leva a campanha Spyder inteira para o Mega Drive: você sai de casa, escolhe seu primeiro Tuxemon, enfrenta treinadores e monstros selvagens e atravessa cidades, rotas, cavernas e o deserto até o fim da história.",
+        "São 98 mapas, 161 personagens e todos os eventos da campanha, convertidos dos mapas originais. Monstros, técnicas, estados, itens, lojas, evoluções, trocas, o PC de armazenamento e a creche seguem as regras do original. O jogo tem dia e noite, 17 músicas refeitas para os chips de som do Mega Drive, efeitos sonoros e gritos dos monstros, e salva na bateria do cartucho.",
+        "Dá para jogar em português do Brasil ou em inglês: a língua é escolhida na primeira vez que o jogo liga e pode ser trocada no menu do título.",
+        "Controles: setas andam, A ou C fala, examina e confirma, B corre e volta nos menus, Start abre o menu (Tuxemon, bolsa, Tuxepédia, cartão e salvar)."
+      ],
+      en: [
+        "Tuxemon is a free monster-catching and training RPG, written in Python by an open source community. This port brings the whole Spyder campaign to the Mega Drive: you leave home, choose your first Tuxemon, face trainers and wild monsters and cross towns, routes, caves and the desert to the end of the story.",
+        "It has 98 maps, 161 characters and every event of the campaign, converted from the original maps. Monsters, techniques, statuses, items, shops, evolutions, trades, the storage PC and the daycare follow the original rules. The game has day and night, 17 songs rearranged for the Mega Drive sound chips, sound effects and monster cries, and it saves to the cartridge battery.",
+        "It can be played in English or Brazilian Portuguese: the language is chosen the first time the game starts and can be changed in the title menu.",
+        "Controls: the arrows walk, A or C talks, examines and confirms, B runs and goes back in menus, Start opens the menu (Tuxemon, bag, Tuxepedia, card and save)."
+      ]
+    },
+    destaques: {
+      pt: ["Campanha Spyder completa, do começo ao fim", "98 mapas e 161 personagens", "Português e inglês", "17 músicas refeitas para o som do Mega Drive", "Dia e noite, salvamento na bateria"],
+      en: ["Full Spyder campaign, from start to end", "98 maps and 161 characters", "English and Portuguese", "17 songs rearranged for the Mega Drive sound chips", "Day and night, battery save"]
+    },
+    video: "img/tuxemon/gameplay.mp4",
+    galeria: [
+      { img: "img/tuxemon/titulo.jpg", legenda: { pt: "Tela de título", en: "Title screen" } },
+      { img: "img/tuxemon/cidade.jpg", legenda: { pt: "A cidade do começo", en: "The starting town" } },
+      { img: "img/tuxemon/rival.jpg", legenda: { pt: "A primeira batalha", en: "The first battle" } },
+      { img: "img/tuxemon/batalha.jpg", legenda: { pt: "Escolhendo a técnica", en: "Choosing a technique" } },
+      { img: "img/tuxemon/estufa.jpg", legenda: { pt: "Explorando o mundo", en: "Exploring the world" } },
+      { img: "img/tuxemon/deserto.jpg", legenda: { pt: "Batalha no deserto", en: "Battle in the desert" } },
+      { img: "img/tuxemon/batalha2.jpg", legenda: { pt: "Monstro selvagem", en: "Wild monster" } },
+      { img: "img/tuxemon/parque.jpg", legenda: { pt: "Rotas e florestas", en: "Routes and forests" } }
+    ],
+    creditos: [
+      { texto: { pt: "Jogo original: projeto Tuxemon (William Edwards, Benjamin Bean e colaboradores), GPLv3", en: "Original game: the Tuxemon project (William Edwards, Benjamin Bean and contributors), GPLv3" }, url: "https://github.com/Tuxemon/Tuxemon" },
+      { texto: { pt: "Arte e textos: autores da comunidade Tuxemon, CC BY-SA", en: "Art and texts: Tuxemon community authors, CC BY-SA" }, url: "https://tuxemon.org" },
+      { texto: { pt: "Música: JRPG Collection, de Yubatake (CC BY 3.0)", en: "Music: JRPG Collection by Yubatake (CC BY 3.0)" } },
+      { texto: { pt: "Port para Mega Drive: Junkatana", en: "Mega Drive port: Junkatana" } }
+    ],
+    links: [
+      { texto: { pt: "Projeto original (Tuxemon)", en: "Original project (Tuxemon)" }, url: "https://tuxemon.org" },
+      { texto: { pt: "Acompanhe no YouTube", en: "Follow on YouTube" }, url: "https://www.youtube.com/@junkatana" }
+    ]
+  },
+  {
     id: "shining-in-the-darkness",
     titulo: "Shining in the Darkness — Map Hack",
     tipo: "romhack",
